@@ -8,8 +8,8 @@
       "sha256": "8deb59f1a8202b7d50b8b77304206ab8ac2d05d3a81566796870c5ba5f8ee60c"
     },
     "README.md": {
-      "bytes": 22826,
-      "sha256": "c20414350531c743f4dcfb9c119f0b55851b66ea130d87da5e937016b56f3677"
+      "bytes": 24185,
+      "sha256": "436c5b10c9061352216fb142f5d0bec130d2a3af51cf6f4e9bafd8f8c8bd3ac8"
     },
     "examples/cann/adapters/cannbench_sigmoid_adapter.py": {
       "bytes": 14233,
@@ -632,8 +632,8 @@
       "sha256": "7878155efb8b9df267367f3ff8a25df3e2680f5f7b8e7ebf34be2a0f977412cf"
     },
     "kernelagent": {
-      "bytes": 1846,
-      "sha256": "6d24d4cbe538aecb8e247e34ff163b273a406ec538609f9114e4b348abc3544a"
+      "bytes": 2182,
+      "sha256": "e9fccb9e627469c9351fcf7c51d7df9473fe867bbed35f331ed64cd01d94e4b0"
     },
     "requirements.lock": {
       "bytes": 512,
@@ -688,8 +688,8 @@
       "sha256": "30c8c09cfb76417c9b592d615c630dfe5bcc65cefa99501d15a7f8b58a5b9ea3"
     },
     "source/apps/agent/src/application/cli.mjs": {
-      "bytes": 9432,
-      "sha256": "e0010b5cb4dcb1df0a67d9d260c999fc49f397139136a1f36191c1e951eeef49"
+      "bytes": 9556,
+      "sha256": "11058a25725bf8e680426ec35e0652ca81c203386284439b9951d5790865f782"
     },
     "source/apps/agent/src/application/client.mjs": {
       "bytes": 4959,
@@ -2779,6 +2779,50 @@
       "bytes": 8663,
       "sha256": "8824e640b75036fda175ce234b6ec907c81a17f42d75c00aad76b9be6ba73ebd"
     },
+    "source/packages/kernelbridge_core/README.md": {
+      "bytes": 1968,
+      "sha256": "265dcdf1839b6c2033d8be465e07401fe0e6ab77b270482b9a259a0e17553a65"
+    },
+    "source/packages/kernelbridge_core/pyproject.toml": {
+      "bytes": 483,
+      "sha256": "bc3ec5888491a1ea604d437defe4b838b6cd687c98b48f7aa527e6e03b13bee9"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/__init__.py": {
+      "bytes": 3990,
+      "sha256": "41d4cbe5fb45d1efcd7a3560976ad74b8045a3a1977ec44853d3542b9a0aa756"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/cli.py": {
+      "bytes": 9883,
+      "sha256": "4bb70b5eaa471042aadcf6766bdda3455bfd7a0f6b1a07c1a6a59d5d77243c2d"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/context.py": {
+      "bytes": 30774,
+      "sha256": "ccb7fa8f064b963cbd04fe482abec23fc2bde142b339c35abe6a5ee57a5d0360"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/curation.py": {
+      "bytes": 19275,
+      "sha256": "276669c4b7ace62a7552dad0642a0b996428ade2fcf3f8c586bd6db9e518cced"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/demo_gqa.py": {
+      "bytes": 28289,
+      "sha256": "d86196835a77610e53510afbabefe9fdb2b9f09a86b077e434a75e78a1195d55"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/fingerprint.py": {
+      "bytes": 41476,
+      "sha256": "2243a9ba6ea4c17a195b2f67be4906b5455395f89eef31775ca585cecbf63098"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/hardware.py": {
+      "bytes": 8045,
+      "sha256": "c1d780a355b06468d5ebfc75dacbfa3ba0dc6bd6c432c8e2618995a156e95954"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/router.py": {
+      "bytes": 18829,
+      "sha256": "b941e9d38f1b16cdcc3aa315f05b99f30d3e1cea2a1b6e2f9b6884c98055364a"
+    },
+    "source/packages/kernelbridge_core/src/kernelbridge_core/search.py": {
+      "bytes": 31643,
+      "sha256": "cb092d4f212627efa688ec49b0b98caf186b04c33bae1443220bf850629778f9"
+    },
     "source/packages/knowledge/README.md": {
       "bytes": 141,
       "sha256": "9d39f27c775f845e3807e81c90f43b1ae665d9250f37ab33ccf4ea94fdd6fb72"
@@ -3006,6 +3050,10 @@
     "source/packages/knowledge/src/kernelcat_knowledge/generated/python_startup.py": {
       "bytes": 28625,
       "sha256": "d6be3ce58a5ebb3f7cbd338fef0a0aa7c77ca9501ad3b972de39be160d876310"
+    },
+    "source/packages/knowledge/src/kernelcat_knowledge/mechanisms_bridge.py": {
+      "bytes": 4438,
+      "sha256": "a84d3a34cc284cc9be954124bd3b6314bfa732a29c10a70f51f2a5d6eb5f5257"
     },
     "source/packages/knowledge/src/kernelcat_knowledge/ports/__init__.py": {
       "bytes": 1461,
@@ -3236,8 +3284,8 @@
       "sha256": "0b9c1cbb7ca450b977072f57b49fcb90ed7a1ee23984f77581c51685c728794a"
     },
     "source/runtime-resources.json": {
-      "bytes": 48441,
-      "sha256": "0ce4a361e123bda4870eee004dc8f6aebb9acd678c572bdf5305c0a996913b03"
+      "bytes": 49210,
+      "sha256": "0439d2bcf1addb9edfb601137386c616b8bef3899ae82539cb3009cbb4beacd0"
     },
     "source/scripts/python_deployment.py": {
       "bytes": 17520,

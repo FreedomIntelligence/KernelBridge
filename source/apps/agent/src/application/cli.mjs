@@ -28,6 +28,7 @@ Explicit task / experiment mode:
   kernelagent session input APPLICATION_ID TEXT [--kind prompt|steer|follow_up] [--input-id ID]
   kernelagent session pause|resume|interrupt APPLICATION_ID
   kernelagent run --help                   Headless execution and managed-runtime commands
+  kernelagent workflow --help              Roofline fingerprinting, divide-and-conquer search, context evolution & GQA demo
 `;
 
 export async function applicationMain(args, early = {}) {

@@ -12,6 +12,14 @@ if [ -f "$BUNDLE/.installation/ready" ]; then
     BOOTSTRAP=${KERNELCAT_BOOTSTRAP_PYTHON:-"$RUNTIME/venv/bin/python"}
 fi
 "$BOOTSTRAP" -I -B "$BUNDLE/install.py" --verify-only >/dev/null
+if [ "${1:-}" = workflow ]; then
+    shift
+    WORKFLOW_PYTHON="$BOOTSTRAP"
+    if [ -f "$BUNDLE/.installation/ready" ] && [ -x "$RUNTIME/venv/bin/python" ]; then
+        WORKFLOW_PYTHON="$RUNTIME/venv/bin/python"
+    fi
+    exec "$WORKFLOW_PYTHON" -I -B "$BUNDLE/source/packages/kernelbridge_core/src/kernelbridge_core/cli.py" "$@"
+fi
 if [ "${1:-}" = session-replay ]; then
     shift
     exec "$NODE" "$BUNDLE/source/apps/agent/scripts/session-replay.ts" "$@"

@@ -209,9 +209,30 @@ Because optimization rules are indexed by physical hardware bottlenecks rather t
 ## 🚀 Quick Start & Usage
 
 > [!NOTE]
-> **Repository Scope (Shipped CLI vs. Paper Modules):** This repository currently ships the `./kernelagent` interactive TUI, operator pipeline, and Ascend NPU evaluation/restore tooling. Full integration of the paper's Roofline parallel search, performance fingerprinting, and evolving external context engine into `./kernelagent` is actively being merged in an upcoming PR.
+> **Integrated Paper Mechanisms (`kernelbridge_core` + `./kernelagent workflow`):** This repository ships both the `./kernelagent` interactive TUI / operator pipeline / Ascend NPU evaluation tooling and the core paper mechanisms — 6D static & cross-platform `msprof`/`ncu` PMU fingerprinting, Roofline-guided parallel Divide→Conquer→Combine search with shape routing, and closed-loop evolving external context (`K_v`, `D_t`, Milestone Replay, bounded `C_t`, and code-diff verified curation) — implemented in [`source/packages/kernelbridge_core`](source/packages/kernelbridge_core) (pure Python 3.11+ stdlib, bridged into `kernelcat_knowledge`) and exposed directly via `./kernelagent workflow`.
 
 KernelBridge is a general-purpose coding and operator-development agent powered by a Pi interactive interface, with session management, tool execution, and recovery handled by KernelBridge. Goal mode, operator evaluation, and NPU tools are enabled on demand.
+
+### Paper Mechanisms & Offline Workflow CLI
+
+The core paper mechanisms run directly from a fresh checkout using Python 3.11+ stdlib with no extra pip dependencies (and pass `install.py --verify-only` before execution):
+
+```sh
+# Run the end-to-end offline 20-workload Ascend 910C GQA demo
+# (1.54x routed speedup vs. 1.09x p_long / 0.85x p_joint, out-of-domain p_fb fallback,
+# Milestone Replay, editable D_t retraction, and code-diff verified 4-way K_0 -> K_1 curation)
+./kernelagent workflow demo
+./kernelagent workflow demo --json
+
+# Individual workflow stages
+./kernelagent workflow fingerprint --input workloads.json --hardware ascend_910c
+./kernelagent workflow partition   --input workloads.json --hardware ascend_910c
+./kernelagent workflow context     --store rules_v0.json --query query_fp.json --platform ascend
+./kernelagent workflow curate      --store rules_v0.json --records exec_records.json --output rules_v1.json
+
+# Run the offline unit & integration test suite
+python3 -I -B -m unittest discover -s tests -v
+```
 
 ### Installation
 
