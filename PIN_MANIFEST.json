@@ -8,8 +8,8 @@
       "sha256": "8deb59f1a8202b7d50b8b77304206ab8ac2d05d3a81566796870c5ba5f8ee60c"
     },
     "README.md": {
-      "bytes": 24231,
-      "sha256": "a61b58a8d7b8b1f83679056bad45f0c025b308f497718a43a6aaced81d21aaae"
+      "bytes": 24375,
+      "sha256": "6185a713c79f2a94e8db98c6a6ef57fbd079ded1be5995245e32049d40a4d365"
     },
     "examples/cann/adapters/cannbench_sigmoid_adapter.py": {
       "bytes": 14233,
